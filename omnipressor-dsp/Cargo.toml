@@ -1,0 +1,8 @@
+[package]
+name = "omnipressor-dsp"
+version = "0.1.0"
+edition = "2021"
+description = "Faithful Rust port of the Omnipressor (modpp) VST per-sample DSP chain, reverse-engineered from Omnipressor.dll"
+license = "MIT"
+
+[dependencies]
